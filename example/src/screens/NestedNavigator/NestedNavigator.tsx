@@ -1,9 +1,9 @@
-import { createStackNavigator } from '@react-navigation/stack';
 import React from 'react';
 
 import { ScreenWithLinks } from './ScreenWithLinks';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
-const { Screen, Navigator } = createStackNavigator();
+const { Screen, Navigator } = createNativeStackNavigator();
 
 export const NestedNavigator = () => {
     return (

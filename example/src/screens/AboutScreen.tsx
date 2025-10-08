@@ -14,6 +14,8 @@ const AboutScreen = () => {
     React.useEffect(() => {
         if (path) {
             DdRum.addAction(RumActionType.CUSTOM, 'DeepLinkComplete', {}, Date.now());
+        } else {
+            DdRum.addAction(RumActionType.CUSTOM, 'AboutScreenLoad', {}, Date.now());
         }
     })
 
